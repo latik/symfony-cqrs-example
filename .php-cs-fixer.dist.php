@@ -7,6 +7,7 @@ $finder = new PhpCsFixer\Finder()
 
 return new PhpCsFixer\Config()
     ->setRiskyAllowed(true)
+    ->setUnsupportedPhpVersionAllowed(true)
     ->setRules([
         '@PhpCsFixer:risky' => true,
     ])
